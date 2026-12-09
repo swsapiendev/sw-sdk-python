@@ -1645,11 +1645,14 @@ Este método recibe los siguientes parametros:
 * Usuario y contraseña ò token
 * XML con datos requeridos para la aceptacion/rechazo de la cancelación
 
+> [!IMPORTANT]
+> Dentro del atributo `RfcPacEnviaSolicitud` debe contener el valor `ICA050422AA6` en ambiente productivo, para ambiente de pruebas `SPR190613I52`.
+
 **Ejemplo de XML**
 ```xml
 <?xml version='1.0' encoding='utf-8'?>
 <SolicitudAceptacionRechazo xmlns:xsd='http://www.w3.org/2001/XMLSchema' 
-    xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' RfcReceptor='LAN7008173R5' RfcPacEnviaSolicitud='DAL050601L35' Fecha='2018-08-22T18:38:05' 
+    xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' RfcReceptor='LAN7008173R5' RfcPacEnviaSolicitud='SPR190613I52' Fecha='2018-08-22T18:38:05' 
     xmlns='http://cancelacfd.sat.gob.mx'>
     <Folios>
         <UUID>06a46e4b-b154-4c12-bb77-f9a63ed55ff2</UUID>
